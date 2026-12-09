@@ -3,7 +3,28 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Unlocked Diary</title>
+<title>The Unlocked Diary | Beauty, Love and Lifestyle Journal</title>
+<meta name="description" content="Every woman has her secrets about love, beauty and life, but here, the diary is unlocked. Makeup tips, elegant style, relationships, home and lifestyle from The Unlocked Diary.">
+<meta name="keywords" content="beauty blog, lifestyle blog, makeup tips, elegant style, classy fashion, women's lifestyle, love and relationships, friendship advice, home decor, self care, The Unlocked Diary">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://theunlockeddiary.github.io/theunlockeddiary.com/">
+<meta name="theme-color" content="#6e1f35">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Unlocked Diary">
+<meta property="og:title" content="The Unlocked Diary | Beauty, Love and Lifestyle Journal">
+<meta property="og:description" content="Every woman has her secrets about love, beauty and life, but here, the diary is unlocked. Makeup tips, elegant style, relationships, home and lifestyle from The Unlocked Diary.">
+<meta property="og:url" content="https://theunlockeddiary.github.io/theunlockeddiary.com/">
+<meta property="og:image" content="https://theunlockeddiary.github.io/theunlockeddiary.com/images/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Unlocked Diary logo: a gold heart lock and key on wine red, with the tagline.">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Unlocked Diary | Beauty, Love and Lifestyle Journal">
+<meta name="twitter:description" content="Every woman has her secrets about love, beauty and life, but here, the diary is unlocked. Makeup tips, elegant style, relationships, home and lifestyle from The Unlocked Diary.">
+<meta name="twitter:image" content="https://theunlockeddiary.github.io/theunlockeddiary.com/images/share.jpg">
+<link rel="apple-touch-icon" href="https://theunlockeddiary.github.io/theunlockeddiary.com/images/logo-square.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://theunlockeddiary.github.io/theunlockeddiary.com/#website", "url": "https://theunlockeddiary.github.io/theunlockeddiary.com/", "name": "The Unlocked Diary", "description": "Every woman has her secrets about love, beauty and life, but here, the diary is unlocked. Makeup tips, elegant style, relationships, home and lifestyle from The Unlocked Diary.", "inLanguage": "en-US", "publisher": {"@id": "https://theunlockeddiary.github.io/theunlockeddiary.com/#brand"}}, {"@type": "Organization", "@id": "https://theunlockeddiary.github.io/theunlockeddiary.com/#brand", "name": "The Unlocked Diary", "url": "https://theunlockeddiary.github.io/theunlockeddiary.com/", "logo": "https://theunlockeddiary.github.io/theunlockeddiary.com/images/logo-square.png", "slogan": "Every woman has her secrets about love, beauty and life, but here, the diary is unlocked.", "sameAs": ["https://www.instagram.com/the.unlocked.diary/", "https://www.tiktok.com/@the.unlocked.diary", "https://www.threads.net/@the.unlocked.diary"]}]}</script>
 <meta name="claude:search" content="A feminine, chic journal about love, friendship, beauty, fashion and life; a beauty and fashion blog written like an unlocked diary of beauty secrets with makeup tips, wardrobe advice and getting-ready rituals. Readers browse a journal of posts by category and open each article to read it in full. Ivory, wine and gold colours, elegant serif headings and an illustrated woman in a gold gown beside a vanity table of perfume, lipstick, a compact and pearls. A lifestyle blog or beauty journal.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%228%2013%20106%20106%22%3E%3Crect%20x%3D%228%22%20y%3D%2213%22%20width%3D%22106%22%20height%3D%22106%22%20rx%3D%2222%22%20fill%3D%22%236e1f35%22/%3E%3Cg%20transform%3D%22translate%286%204%29%20scale%281.1%29%22%3E%3Cpath%20d%3D%22M34%2050%20V32%20A16%2016%200%200%201%2066%2032%20V38%22%20fill%3D%22none%22%20stroke%3D%22%23c9a35a%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M50%2060%20C50%2047%2031%2041%2025%2052%20C19%2063%2028%2076%2050%2096%20C72%2076%2081%2063%2075%2052%20C69%2041%2050%2047%2050%2060%20Z%22%20fill%3D%22%23e3c27e%22/%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2266%22%20r%3D%224.5%22%20fill%3D%22%236e1f35%22/%3E%3Cpath%20d%3D%22M48%2068%20L46.5%2078%20L53.5%2078%20L52%2068%20Z%22%20fill%3D%22%236e1f35%22/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -417,9 +438,9 @@ const route=()=>{
     const p=posts[i],nx=posts[i+1]||posts[0];
     art.innerHTML=`<a class="back" href="#journal">← All posts</a>${meta(p)}<h1>${esc(p.title)}</h1>${thumb(p)}<div class="body">${p.body}</div>${shopHtml(p)}${nx!==p?`<div class="next"><p class="meta">Read next</p><a href="#${nx.slug}">${esc(nx.title)}</a></div>`:""}`;
     home.hidden=true;art.hidden=false;window.scrollTo(0,0);
-    document.title=p.title+" | The Unlocked Diary";
+    document.title=p.title+" | The Unlocked Diary";{const md=document.querySelector('meta[name="description"]');if(md)md.setAttribute("content",p.excerpt);}
   }else{
-    art.hidden=true;home.hidden=false;document.title="The Unlocked Diary";
+    art.hidden=true;home.hidden=false;document.title="The Unlocked Diary | Beauty, Love and Lifestyle Journal";{const md=document.querySelector('meta[name="description"]');if(md)md.setAttribute("content","Every woman has her secrets about love, beauty and life, but here, the diary is unlocked. Makeup tips, elegant style, relationships, home and lifestyle from The Unlocked Diary.");}
     if(h){const t=document.getElementById(h);if(t)t.scrollIntoView();}else window.scrollTo(0,0);
   }
 };

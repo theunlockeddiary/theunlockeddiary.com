@@ -4,4 +4,4 @@ Every woman has her secrets about love, friendships, beauty and life, but here, 
 
 A black-and-gold journal on love, friendship, beauty, fashion and life. The whole site is a single page, `index.html`, served by GitHub Pages.
 
-Instagram and TikTok: @the.unlocked.diary
+Instagram, TikTok and Threads: @the.unlocked.diary

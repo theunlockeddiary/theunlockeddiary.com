@@ -242,6 +242,17 @@ a{color:inherit}
 .post .body ul{margin:0 0 18px;padding-left:22px}
 .post .body li{margin-bottom:8px}
 .post .body li::marker{color:var(--gold)}
+.shop{margin-top:44px;padding:28px clamp(18px,3vw,32px);background:var(--card);border:1px solid var(--line);border-radius:10px}
+.shop h2{font-size:32px;color:var(--wine);margin:0 0 6px}
+.shop .lead{margin:0 0 20px;color:var(--soft);font-size:15px}
+.picks{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}
+.pick{border-top:1px solid var(--gold);padding-top:12px}
+.pick .b{font-size:13px;color:var(--soft);display:flex;justify-content:space-between;gap:8px}
+.pick .b span{color:var(--gold);white-space:nowrap}
+.pick h4{font:600 21px/1.15 "Cormorant Garamond",Georgia,serif;margin:4px 0 6px}
+.pick p{margin:0;font-size:15px;color:var(--soft)}
+.pick a{display:inline-flex;align-items:center;min-height:44px;color:var(--wine);font-weight:500}
+.disc{margin:18px 0 0;font-size:13px;color:var(--soft)}
 .next{margin-top:48px;padding-top:28px;border-top:1px solid var(--line)}
 .next a{font:600 26px/1.15 "Cormorant Garamond",Georgia,serif;text-decoration:none}
 .next a:hover{color:var(--wine)}
@@ -273,7 +284,7 @@ footer p{margin:0;font-size:15px;opacity:.85}
 {
 /* POSTS: newest first. To publish a new post, add an object at the top of this array. */
 const posts = [
-{slug:"gentle-new-year-reset",title:"A gentle reset for the new year",cat:"Life",date:"2026-12-09",read:4,art:"diary",
+{slug:"gentle-new-year-reset",shop:[{"brand": "Smythson", "name": "Panama notebook", "why": "A leather-bound diary worthy of your word of the year.", "tier": "$$$", "link": ""}, {"brand": "Intelligent Change", "name": "The Five Minute Journal", "why": "Guided morning and evening prompts if a blank page feels daunting.", "tier": "$$", "link": ""}, {"brand": "Diptyque", "name": "Baies scented candle", "why": "A small luxury for your weekly ritual: blackcurrant and rose.", "tier": "$$$", "link": ""}],title:"A gentle reset for the new year",cat:"Life",date:"2026-12-09",read:4,art:"diary",
 excerpt:"Forget the long list of resolutions. Three quiet questions and one small ritual will carry you further into the new year.",
 body:`<p>Every January the world tells us to become someone new: wake at five, give up sugar, overhaul everything by Monday. Most of those promises are gone by February. This year, try something softer. A reset that starts with honesty rather than pressure.</p>
 <h3>Ask yourself three questions</h3>
@@ -285,7 +296,7 @@ body:`<p>Every January the world tells us to become someone new: wake at five, g
 <p>Pick one small thing you will do every week, just for you. A Sunday evening face mask and an hour without your phone. A walk on Saturday morning. Fresh flowers on your table. Small rituals, kept faithfully, change how a whole year feels.</p>
 <h3>Let go of one thing</h3>
 <p>Finally, choose one thing to leave in this year: a grudge, a habit, a version of yourself you have outgrown. You don't need to announce it. Just close the page and turn to a fresh one.</p>`},
-{slug:"winter-skin-smooth-makeup",title:"Winter skin: keeping your makeup smooth when the air turns dry",cat:"Beauty",date:"2026-12-08",read:4,art:"perfume",
+{slug:"winter-skin-smooth-makeup",shop:[{"brand": "Drunk Elephant", "name": "Protini Polypeptide Cream", "why": "A cushiony moisturiser that keeps foundation from clinging.", "tier": "$$$", "link": ""}, {"brand": "SkinCeuticals", "name": "Hydrating B5 Gel", "why": "Hyaluronic acid serum to press into damp skin before moisturiser.", "tier": "$$$", "link": ""}, {"brand": "Elizabeth Arden", "name": "Eight Hour Cream", "why": "The cult balm for dry patches, cheekbone glow and lips.", "tier": "$$", "link": ""}, {"brand": "Laneige", "name": "Lip Sleeping Mask", "why": "Overnight lip treatment so lipstick goes on smooth.", "tier": "$$", "link": ""}, {"brand": "Rare Beauty", "name": "Soft Pinch Liquid Blush", "why": "A creamy blush that melts into dry skin instead of clinging.", "tier": "$$", "link": ""}],title:"Winter skin: keeping your makeup smooth when the air turns dry",cat:"Beauty",date:"2026-12-08",read:4,art:"perfume",
 excerpt:"Cold air outside, heating inside, and suddenly foundation sits on every dry patch. A few small changes keep your base soft and glowing all season.",
 body:`<p>Every December the same thing happens: the foundation that looked flawless in October starts clinging to the sides of my nose and settling into fine lines by lunchtime. The product hasn't changed. My skin has. Cold air holds very little moisture, and indoor heating dries it out even further.</p>
 <h3>Start the night before</h3>
@@ -297,7 +308,7 @@ body:`<p>Every December the same thing happens: the foundation that looked flawl
 <h3>Keep a rescue in your bag</h3>
 <p>A small balm does it all: smooth it over dry patches, dab it on cheekbones for glow, and use it on your lips. Pressing it gently over makeup with your fingertips revives a tired base without starting over.</p>
 <p>Winter skin isn't a problem to fight. It just asks for a softer, richer routine, and the reward is that lit-from-within look that feels made for the season.</p>`},
-{slug:"vanity-corner-you-love",title:"Creating a vanity corner you love",cat:"Home",date:"2026-12-07",read:4,art:"candle",
+{slug:"vanity-corner-you-love",shop:[{"brand": "Umbra", "name": "Hub round mirror", "why": "A slim round frame that turns a plain table into a vanity.", "tier": "$$", "link": ""}, {"brand": "simplehuman", "name": "Sensor makeup mirror", "why": "Lit magnifying mirror that shows true daylight colour.", "tier": "$$$", "link": ""}, {"brand": "Jonathan Adler", "name": "Lacquer and brass vanity trays", "why": "Corral perfume and lipsticks so the table looks intentional.", "tier": "$$$", "link": ""}, {"brand": "Diptyque", "name": "Baies scented candle", "why": "The one thing on the table just for joy.", "tier": "$$$", "link": ""}],title:"Creating a vanity corner you love",cat:"Home",date:"2026-12-07",read:4,art:"candle",
 excerpt:"You don't need a big dressing room. A small, beautiful corner just for getting ready can change how every morning feels.",
 body:`<p>Getting ready feels completely different when you do it somewhere lovely. You don't need a walk-in closet or a Hollywood mirror. A small corner of your bedroom, set up with care, can turn a rushed routine into a few minutes that feel like yours.</p>
 <h3>Find your spot</h3>
@@ -310,7 +321,7 @@ body:`<p>Getting ready feels completely different when you do it somewhere lovel
 <p>A candle, a few fresh flowers, a photo that makes you smile. Something with no job except to make the corner feel like yours.</p>
 <h3>Keep it reset</h3>
 <p>Spend two minutes each evening putting everything back. Tomorrow morning, you'll walk up to a calm, beautiful space, and that sets the tone for the whole day.</p>`},
-{slug:"friendships-that-make-you-glow",title:"The friendships that make you glow",cat:"Love & friendship",date:"2026-12-06",read:4,art:"lady",
+{slug:"friendships-that-make-you-glow",shop:[{"brand": "Smythson", "name": "Correspondence cards", "why": "A handwritten note still beats any text message.", "tier": "$$$", "link": ""}, {"brand": "Polaroid", "name": "Go Generation 2 camera", "why": "Instant photos from your brunches to give away on the spot.", "tier": "$$", "link": ""}],title:"The friendships that make you glow",cat:"Love & friendship",date:"2026-12-06",read:4,art:"lady",
 excerpt:"Some friends leave you lighter, others leave you tired. How to notice the difference, and how to keep the good ones close when life gets busy.",
 body:`<p>We spend so much time on our skin, our hair and our wardrobe, and far less on the thing that changes how we look more than any serum: the people around us. You know the glow you have after a long lunch with a friend who truly gets you. That is real, and it is worth protecting.</p>
 <h3>Notice how you feel afterwards</h3>
@@ -322,7 +333,7 @@ body:`<p>We spend so much time on our skin, our hair and our wardrobe, and far l
 <ul><li><strong>Put it in the calendar.</strong> A standing monthly brunch beats a vague "we should catch up".</li><li><strong>Send the small message.</strong> "Saw this and thought of you" takes ten seconds and means a lot.</li><li><strong>Show up for the big moments.</strong> Birthdays, losses and new beginnings are remembered.</li></ul>
 <h3>It's allowed to outgrow people</h3>
 <p>Not every friendship is meant to last forever, and that's not a failure. Some people walk with you for a season. Thank them in your heart, let the friendship rest, and make room for the ones that make you glow.</p>`},
-{slug:"five-minute-face",title:"The five-minute face for busy mornings",cat:"Makeup",date:"2026-12-04",read:3,art:"compact",
+{slug:"five-minute-face",shop:[{"brand": "ILIA", "name": "Super Serum Skin Tint SPF 40", "why": "Light coverage with sunscreen in one step; wide shade range.", "tier": "$$$", "link": ""}, {"brand": "NARS", "name": "Radiant Creamy Concealer", "why": "A dot under the eyes and around the nose is all you need.", "tier": "$$$", "link": ""}, {"brand": "Glossier", "name": "Boy Brow", "why": "Brush-up brow gel that makes the whole face look finished.", "tier": "$$", "link": ""}, {"brand": "Lancôme", "name": "Lash Idôle mascara", "why": "Lifted, separated lashes in one coat.", "tier": "$$", "link": ""}, {"brand": "Rare Beauty", "name": "Soft Pinch Liquid Blush", "why": "One shade for cheeks and lips; a tiny drop is plenty.", "tier": "$$", "link": ""}],title:"The five-minute face for busy mornings",cat:"Makeup",date:"2026-12-04",read:3,art:"compact",
 excerpt:"No time, no problem. Five products, five minutes, and you'll look rested, polished and ready for anything the day brings.",
 body:`<p>Some mornings there simply isn't time for a full routine. This is the face I can do with my coffee in one hand: five steps that make me look awake and put-together, even when I'm running late.</p>
 <h3>1. Even out, don't cover up</h3>
@@ -336,7 +347,7 @@ body:`<p>Some mornings there simply isn't time for a full routine. This is the f
 <h3>5. A lip you don't have to think about</h3>
 <p>A tinted balm or a sheer lipstick in your "my lips but better" shade. It can be applied without a mirror and won't show it when it fades.</p>
 <p>Keep these five together in one small pouch and you'll never have to hunt for them on a rushed morning.</p>`},
-{slug:"capsule-work-wardrobe",title:"A capsule work wardrobe in soft neutrals",cat:"Fashion",date:"2026-11-30",read:5,art:"dress",
+{slug:"capsule-work-wardrobe",shop:[{"brand": "Theory", "name": "Tailored blazer", "why": "Sharp, single-breasted tailoring that goes over everything.", "tier": "$$$$", "link": ""}, {"brand": "Theory", "name": "Treeca trousers", "why": "Clean-lined trousers that survive a full workweek.", "tier": "$$$", "link": ""}, {"brand": "Everlane", "name": "Silk blouses and fine knits", "why": "Quiet basics in neutral colours for layering.", "tier": "$$", "link": ""}, {"brand": "Reformation", "name": "Satin slip skirt", "why": "Fabric that moves, for the softer side of the wardrobe.", "tier": "$$$", "link": ""}],title:"A capsule work wardrobe in soft neutrals",cat:"Fashion",date:"2026-11-30",read:5,art:"dress",
 excerpt:"Fewer pieces, more outfits. How to build a polished workweek wardrobe around neutrals and one colour you love.",
 body:`<p>The secret to always looking elegant isn't owning more clothes. It's owning the right ones, in colours that all work together. A capsule wardrobe means getting dressed takes two minutes and every combination looks intentional.</p>
 <h3>Choose your palette</h3>
@@ -347,7 +358,7 @@ body:`<p>The secret to always looking elegant isn't owning more clothes. It's ow
 <p>With a calm base, small details shine: a silk scarf, pearl studs, a structured handbag, a belt that defines the waist. Change those, and the same outfit feels new.</p>
 <h3>Buy slowly</h3>
 <p>Before adding something new, ask whether it goes with at least three things you already own. If it doesn't, it probably won't get worn. Quality matters more than quantity, so put your budget into the coat and the blazer, the pieces seen most.</p>`},
-{slug:"finding-your-red-lipstick",title:"How to find the red lipstick that's truly yours",cat:"Makeup",date:"2026-11-26",read:4,art:"lipstick",
+{slug:"finding-your-red-lipstick",shop:[{"brand": "MAC", "name": "Ruby Woo", "why": "The iconic blue-red matte for cool undertones.", "tier": "$$", "link": ""}, {"brand": "MAC", "name": "Lady Danger", "why": "A bright orange-red that lights up warm undertones.", "tier": "$$", "link": ""}, {"brand": "Dior", "name": "Rouge Dior, 999", "why": "The legendary true red that flatters almost everyone.", "tier": "$$$", "link": ""}, {"brand": "Fenty Beauty", "name": "Stunna Lip Paint, Uncensored", "why": "A long-wearing true red made to suit every skin tone.", "tier": "$$", "link": ""}, {"brand": "Pat McGrath Labs", "name": "MatteTrance lipstick, Elson", "why": "A rich, velvety red for deeper skin tones and evenings out.", "tier": "$$$", "link": ""}],title:"How to find the red lipstick that's truly yours",cat:"Makeup",date:"2026-11-26",read:4,art:"lipstick",
 excerpt:"Every woman can wear red. The trick is matching the undertone of the red to the undertone of your skin.",
 body:`<p>A red lip is the most elegant thing in any makeup bag. It works with jeans, with a little black dress, with nothing on your eyes but mascara. If you've ever felt red "isn't for you", it's likely you just haven't met your red yet.</p>
 <h3>Know your undertone</h3>
@@ -358,7 +369,7 @@ body:`<p>A red lip is the most elegant thing in any makeup bag. It works with je
 <h3>Wear it with confidence</h3>
 <p>Line your lips first with a matching pencil, then fill in the whole lip with it. This stops feathering and helps colour last. Apply lipstick from the centre outward, blot with a tissue, and apply a second thin layer.</p>
 <p>Keep the rest of the face soft: groomed brows, a little mascara, a touch of blush. Let the lips be the star.</p>`},
-{slug:"wearing-pearls-today",title:"Pearls, without looking like your grandmother",cat:"Fashion",date:"2026-11-22",read:3,art:"pearls",
+{slug:"wearing-pearls-today",shop:[{"brand": "Mejuri", "name": "Pearl stud earrings", "why": "Everyday pearl studs in gold vermeil.", "tier": "$$$", "link": ""}, {"brand": "Sophie Buhai", "name": "Pearl jewellery", "why": "Modern, sculptural pearls that never look dated.", "tier": "$$$$", "link": ""}, {"brand": "Jennifer Behr", "name": "Pearl hair clips", "why": "An easy way to dress up a simple low bun.", "tier": "$$$", "link": ""}, {"brand": "Mikimoto", "name": "Cultured pearl strand", "why": "The investment piece, if you want the real thing.", "tier": "$$$$", "link": ""}],title:"Pearls, without looking like your grandmother",cat:"Fashion",date:"2026-11-22",read:3,art:"pearls",
 excerpt:"Pearls are back, and they're more versatile than you think. Five fresh ways to wear a timeless classic.",
 body:`<p>Pearls have a reputation for being formal, even a little old-fashioned. But worn the right way they're the chicest thing you can own: soft, luminous and flattering against every skin tone.</p>
 <h3>Mix them with the unexpected</h3>
@@ -385,6 +396,8 @@ const tint={"Makeup":"var(--rose)","Fashion":"var(--champ)","Beauty":"var(--rose
 const thumb=p=>{const[x,y,w,h]=place[p.art]||place.perfume;return `<svg class="thumb" viewBox="0 0 300 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="300" height="200" fill="${tint[p.cat]||"var(--rose)"}"/><circle cx="150" cy="96" r="78" fill="var(--bg)" opacity=".55"/><circle cx="150" cy="96" r="78" fill="none" stroke="var(--gold)" stroke-width="2"/><rect y="172" width="300" height="28" fill="var(--shelf)"/><ellipse cx="150" cy="173" rx="62" ry="5" fill="#000" opacity=".5"/><use href="#${p.art}" x="${x}" y="${y}" width="${w}" height="${h}"/></svg>`};
 const meta=p=>`<p class="meta"><b>${esc(p.cat)}</b> · ${fmt(p.date)} · ${p.read} min read</p>`;
 
+const safeUrl=u=>/^https:\/\//.test(u||"")?u:"";
+const shopHtml=p=>{if(!p.shop||!p.shop.length)return "";const any=p.shop.some(x=>safeUrl(x.link));return `<section class="shop" aria-label="Shop the post"><h2>Shop the post</h2><p class="lead">Our edit of the mid-range and luxury pieces worth your money.</p><div class="picks">${p.shop.map(x=>`<div class="pick"><div class="b">${esc(x.brand)}<span>${esc(x.tier)}</span></div><h4>${esc(x.name)}</h4><p>${esc(x.why)}</p>${safeUrl(x.link)?`<a href="${esc(x.link)}" rel="sponsored noopener">Shop now</a>`:""}</div>`).join("")}</div><p class="disc">${any?"Some links are affiliate links: if you buy through them, The Unlocked Diary may earn a small commission at no extra cost to you. ":""}Price guide: $$ $20 to $50, $$$ $50 to $150, $$$$ over $150.</p></section>`};
 let filter="All";
 const render=()=>{
   const list=posts.filter(p=>filter==="All"||p.cat===filter);
@@ -402,7 +415,7 @@ const route=()=>{
   const art=$("#post"),home=$("#home");
   if(i>-1){
     const p=posts[i],nx=posts[i+1]||posts[0];
-    art.innerHTML=`<a class="back" href="#journal">← All posts</a>${meta(p)}<h1>${esc(p.title)}</h1>${thumb(p)}<div class="body">${p.body}</div>${nx!==p?`<div class="next"><p class="meta">Read next</p><a href="#${nx.slug}">${esc(nx.title)}</a></div>`:""}`;
+    art.innerHTML=`<a class="back" href="#journal">← All posts</a>${meta(p)}<h1>${esc(p.title)}</h1>${thumb(p)}<div class="body">${p.body}</div>${shopHtml(p)}${nx!==p?`<div class="next"><p class="meta">Read next</p><a href="#${nx.slug}">${esc(nx.title)}</a></div>`:""}`;
     home.hidden=true;art.hidden=false;window.scrollTo(0,0);
     document.title=p.title+" | The Unlocked Diary";
   }else{

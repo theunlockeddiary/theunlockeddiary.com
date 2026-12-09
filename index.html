@@ -157,6 +157,7 @@ a{color:inherit}
       <a href="#journal" data-f="Love &amp; friendship">Love &amp; friendship</a>
       <a href="#journal" data-f="Life">Life</a>
       <a href="#journal" data-f="Home">Home</a>
+      <a href="#journal" data-f="Travel">Travel</a>
       <a href="#about">About</a>
     </nav>
   </div>
@@ -225,6 +226,7 @@ a{color:inherit}
           <button class="chip" data-f="Love &amp; friendship" aria-pressed="false">Love &amp; friendship</button>
           <button class="chip" data-f="Life" aria-pressed="false">Life</button>
           <button class="chip" data-f="Home" aria-pressed="false">Home</button>
+          <button class="chip" data-f="Travel" aria-pressed="false">Travel</button>
         </div>
       </div>
       <div id="feat"></div>
@@ -415,7 +417,7 @@ const fmt=d=>{const[y,m,dd]=d.split("-").map(Number);return new Date(y,m-1,dd).t
 g+=`<rect x="140" y="98" width="20" height="9" rx="3" fill="url(#gGold)"/>`;$("#pearlRow").innerHTML=g;}
 
 const place={candle:[115,22,70,150],diary:[50,82,200,75],lady:[100,0,100,200],perfume:[100,32,100,140],lipstick:[125,30,50,142],compact:[65,72,170,100],pearls:[20,60,260,110],dress:[95,10,110,165],polish:[118,40,64,132]};
-const tint={"Makeup":"var(--rose)","Fashion":"var(--champ)","Beauty":"var(--rose)","Love & friendship":"var(--champ)","Life":"var(--rose)","Home":"var(--champ)"};
+const tint={"Makeup":"var(--rose)","Fashion":"var(--champ)","Beauty":"var(--rose)","Love & friendship":"var(--champ)","Life":"var(--rose)","Home":"var(--champ)","Travel":"var(--rose)"};
 const thumb=p=>{const[x,y,w,h]=place[p.art]||place.perfume;return `<svg class="thumb" viewBox="0 0 300 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="300" height="200" fill="${tint[p.cat]||"var(--rose)"}"/><circle cx="150" cy="96" r="78" fill="var(--bg)" opacity=".55"/><circle cx="150" cy="96" r="78" fill="none" stroke="var(--gold)" stroke-width="2"/><rect y="172" width="300" height="28" fill="var(--shelf)"/><ellipse cx="150" cy="173" rx="62" ry="5" fill="#2b1a1f" opacity=".14"/><use href="#${p.art}" x="${x}" y="${y}" width="${w}" height="${h}"/></svg>`};
 const meta=p=>`<p class="meta"><b>${esc(p.cat)}</b> · ${fmt(p.date)} · ${p.read} min read</p>`;
 
@@ -424,7 +426,7 @@ let filter="All";
 const render=()=>{
   const list=posts.filter(p=>filter==="All"||p.cat===filter);
   document.querySelectorAll(".chip").forEach(b=>b.setAttribute("aria-pressed",b.dataset.f===filter));
-  if(!list.length){$("#feat").innerHTML=`<p class="empty">No posts in this category yet. New ones are on the way.</p>`;$("#grid").innerHTML="";return;}
+  if(!list.length){$("#feat").innerHTML=`<p class="empty">No entries here yet. The first ones are on their way.</p>`;$("#grid").innerHTML="";return;}
   const f=list[0];
   $("#feat").innerHTML=`<a class="feat" href="#${f.slug}">${thumb(f)}<div>${meta(f)}<h3>${esc(f.title)}</h3><p class="x">${esc(f.excerpt)}</p><span class="more">Read the post</span></div></a>`;
   $("#grid").innerHTML=list.slice(1).map(p=>`<a class="card" href="#${p.slug}">${thumb(p)}${meta(p)}<h3>${esc(p.title)}</h3><p class="x">${esc(p.excerpt)}</p></a>`).join("");
